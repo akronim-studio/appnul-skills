@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "repo": "akronim-studio/appnul-skills",
+  "homepage": "https://appnul-skills.pages.dev",
+  "installAll": "npx skills add akronim-studio/appnul-skills",
+  "socials": {
+    "telegram": "https://t.me/appnul",
+    "youtube": "https://youtube.com/@appnul",
+    "tiktok": "https://tiktok.com/@appnul",
+    "instagram": "https://instagram.com/appnul.app",
+    "hub": "https://appnul.pages.dev",
+    "portfolioRu": "https://akronim-studio.pages.dev/#works",
+    "portfolioEn": "https://akronim-studio.pages.dev/?lang=en#works"
+  },
+  "skills": [
+    {
+      "slug": "anti-neuroslop",
+      "category": "ui",
+      "flagship": true,
+      "version": "1.0.0",
+      "installCmd": "npx skills add akronim-studio/appnul-skills --skill anti-neuroslop",
+      "triggers": {
+        "en": ["neuroslop", "AI slop", "redesign this UI"],
+        "ru": ["нейрослоп", "это нейрослоп"]
+      },
+      "title": {
+        "en": "Anti-Neuroslop",
+        "ru": "Анти-нейрослоп"
+      },
+      "tagline": {
+        "en": "6-point UI self-audit and 3–4 visual directions before touching code",
+        "ru": "Само-аудит из 6 точек и 3–4 визуальных варианта до правки кода"
+      },
+      "summary": {
+        "en": "Catches generic AI UI clutter proactively before review, and turns reactive redesign requests into a self-contained HTML comparison workbench at 1440px and 390px instead of blind CSS edits.",
+        "ru": "Ловит визуальный мусор и «коробки в коробках» сам до показа, а по слову «нейрослоп» собирает локальную HTML-страницу с 3–4 структурно разными вариантами на 1440 и 390 px вместо правок наугад."
+      },
+      "highlights": {
+        "en": [
+          "Auto 6-point visual audit across 1440px, 390px, and landscape",
+          "Standalone neuroslop-review.html with isolated iframes and viewport toggle",
+          "Zero blind production edits until one direction is chosen"
+        ],
+        "ru": [
+          "Авто-проверка 6 дефектов на 1440, 390 и в альбомном режиме",
+          "Локальный neuroslop-review.html с изолированными фреймами и переключением 1440 / 390",
+          "Никаких правок боевого кода наугад до выбора варианта"
+        ]
+      },
+      "provenOn": ["Kaiju Words", "Cheaters"]
+    },
+    {
+      "slug": "ux-declutter",
+      "category": "ui",
+      "flagship": false,
+      "version": "1.0.0",
+      "installCmd": "npx skills add akronim-studio/appnul-skills --skill ux-declutter",
+      "triggers": {
+        "en": ["declutter UI", "cluttered block", "visual mess"],
+        "ru": ["перегружен", "бардак", "упрости блок"]
+      },
+      "title": {
+        "en": "UX Declutter",
+        "ru": "Разбор бардака"
+      },
+      "tagline": {
+        "en": "7-step cleanup that restores one clear focus per UI block",
+        "ru": "7 шагов, чтобы вернуть один ясный фокус в перегруженный блок"
+      },
+      "summary": {
+        "en": "Inventories every text style, button, and badge inside a crowded section, sorts elements into four strict buckets, replaces raw numbers with color scales, and reports every removed item transparently.",
+        "ru": "Описывает все элементы перегруженного блока, раскладывает их по 4 корзинам, выравнивает иерархию и заменяет ряды цифр одной понятной шкалой без молчаливой потери данных."
+      },
+      "highlights": {
+        "en": [
+          "Strict 4-bucket triage so nothing useful disappears silently",
+          "Caps each block at 3 text styles and 1 alignment axis",
+          "Turns distracting numeric clutter into compact visual scales"
+        ],
+        "ru": [
+          "Разбор по 4 корзинам — ничего полезного не теряется молча",
+          "Не больше 3 стилей текста и одна ось выравнивания в блоке",
+          "Замена шумных рядов цифр наглядной цветовой шкалой"
+        ]
+      },
+      "provenOn": ["Cheaters", "Kaiju Words"]
+    },
+    {
+      "slug": "ux-copy-flow",
+      "category": "copy",
+      "flagship": false,
+      "version": "1.0.0",
+      "installCmd": "npx skills add akronim-studio/appnul-skills --skill ux-copy-flow",
+      "triggers": {
+        "en": ["clean UI copy", "remove decorative periods", "microcopy"],
+        "ru": ["убери точки", "живой текст", "микрокопи"]
+      },
+      "title": {
+        "en": "UX Copy Flow",
+        "ru": "Живой текст UI"
+      },
+      "tagline": {
+        "en": "Natural headings, buttons, and labels without choppy AI fragments",
+        "ru": "Естественные заголовки, кнопки и подписи без декоративных точек"
+      },
+      "summary": {
+        "en": "Cleans staccato slogans and unnecessary terminal periods in short RU/EN interface copy while carefully protecting real sentences, abbreviations, URLs, versions, and prices.",
+        "ru": "Убирает рубленые фразы и лишние точки в заголовках, кнопках и коротких подписях RU/EN, аккуратно сохраняя обычные предложения, сокращения, версии, цены и ссылки."
+      },
+      "highlights": {
+        "en": [
+          "Removes decorative stops on headings, CTAs, and short labels",
+          "Reconnects staccato fragments into natural phrasing",
+          "Never runs blind regex over prose, URLs, versions, or abbreviations"
+        ],
+        "ru": [
+          "Убирает декоративные точки в заголовках, кнопках и лейблах",
+          "Склеивает рваные обрывки в живую естественную фразу",
+          "Никакой слепой автозамены по абзацам, версиям, URL и сокращениям"
+        ]
+      },
+      "provenOn": ["Portfolio", "Publish Desk"]
+    },
+    {
+      "slug": "ux-text-wrap",
+      "category": "copy",
+      "flagship": false,
+      "version": "1.0.0",
+      "installCmd": "npx skills add akronim-studio/appnul-skills --skill ux-text-wrap",
+      "triggers": {
+        "en": ["text wrapping", "orphan words", "non-breaking spaces"],
+        "ru": ["переносы строк", "висячее слово", "неразрывный пробел"]
+      },
+      "title": {
+        "en": "UX Text Wrap",
+        "ru": "Типографика переносов"
+      },
+      "tagline": {
+        "en": "Balanced lines, non-breaking spaces, and zero orphan words in RU/EN",
+        "ru": "Ровные строки, неразрывные пробелы и ноль висячих слов в RU и EN"
+      },
+      "summary": {
+        "en": "Applies balanced heading wrapping, pretty body paragraphs, U+00A0 glue after short words and numbers, non-breaking hyphens, and semantic line breaks checked across 320px to 1440px.",
+        "ru": "Настраивает ровные переносы заголовков, pretty-абзацы, неразрывные пробелы после коротких слов и чисел, неразрывные дефисы и проверку без висячих слов от 320 до 1440 px."
+      },
+      "highlights": {
+        "en": [
+          "CSS text-wrap: balance on titles and pretty on body copy",
+          "U+00A0 glue for RU/EN prepositions, dashes, units, and prices",
+          "One-thought-per-line formatting for short status messages"
+        ],
+        "ru": [
+          "text-wrap: balance на заголовках и pretty на абзацах",
+          "Неразрывный пробел для предлогов, тире, единиц и цен",
+          "Короткие уведомления по одной мысли на строку"
+        ]
+      },
+      "provenOn": ["Portfolio", "LiveSubs"]
+    },
+    {
+      "slug": "game-audio-real-sfx",
+      "category": "game",
+      "flagship": false,
+      "version": "1.0.0",
+      "installCmd": "npx skills add akronim-studio/appnul-skills --skill game-audio-real-sfx",
+      "triggers": {
+        "en": ["game SFX", "Web Audio", "synthetic sound"],
+        "ru": ["живой звук", "аудио нейрослоп", "звуки в игре"]
+      },
+      "title": {
+        "en": "Real Game SFX",
+        "ru": "Живой звук игры"
+      },
+      "tagline": {
+        "en": "Recorded CC0 foley and acoustic instruments over harsh oscillators",
+        "ru": "Живые CC0-сэмплы и инструменты вместо дешёвых осцилляторов"
+      },
+      "summary": {
+        "en": "Replaces synthetic Web Audio beeps and white-noise hiss with curated CC0 recordings, DFT/FFT pitch verification, Safari-safe formats, room reverb, round-robin variation, and a DFS graph safety test.",
+        "ru": "Заменяет пищащие осцилляторы и белый шум на живые записи Kenney и VSCO-2-CE с замером частоты f0, ревербом комнаты, round-robin, DFS-проверкой графа и пультом прослушивания."
+      },
+      "highlights": {
+        "en": [
+          "Zero bare oscillators or white-noise percussion once samples load",
+          "Safari-safe .wav/.mp3 pipeline plus mandatory DFT/FFT f0 check",
+          "Includes DFS gain-safety test and minimal sound-desk.html"
+        ],
+        "ru": [
+          "0 голых осцилляторов и белого шума при загруженных сэмплах",
+          "Безопасные для Safari .wav/.mp3 и обязательный замер f0",
+          "DFS-тест безопасности графа и минимальный пульт sound-desk.html"
+        ]
+      },
+      "provenOn": ["Cheaters", "Kaiju Words"]
+    },
+    {
+      "slug": "game-progressive-ux",
+      "category": "game",
+      "flagship": false,
+      "version": "1.0.0",
+      "installCmd": "npx skills add akronim-studio/appnul-skills --skill game-progressive-ux",
+      "triggers": {
+        "en": ["game onboarding", "progressive disclosure", "menu wall"],
+        "ru": ["онбординг игры", "меню до первого хода", "обучение через сюжет"]
+      },
+      "title": {
+        "en": "Game Progressive UX",
+        "ru": "Старт игры без стен меню"
+      },
+      "tagline": {
+        "en": "Story-driven game onboarding with zero menus before the first move",
+        "ru": "Подача игры и новых механик через сюжет без меню до первого хода"
+      },
+      "summary": {
+        "en": "Keeps players out of sprawling loadout and shop screens until they finish their first playable loop, unlocking new characters, maps, and controls strictly through clear narrative motivation.",
+        "ru": "Убирает магазины, роли и экраны отряда до первой победы — каждый новый элемент и персонаж открывается ровно тогда, когда сюжет дал для него понятный повод."
+      },
+      "highlights": {
+        "en": [
+          "Straight from short intro (skippable) into the first move",
+          "Zero locked tabs or future-era spoilers on mission one",
+          "Includes ?reset=1 flow check for first-time player testing"
+        ],
+        "ru": [
+          "Короткая завязка с пропуском и сразу в первый ход",
+          "0 закрытых вкладок и заглушек на стартовой миссии",
+          "Обязательный сброс прогресса ?reset=1 для проверки пути новичка"
+        ]
+      },
+      "provenOn": ["Cheaters"]
+    }
+  ]
+}

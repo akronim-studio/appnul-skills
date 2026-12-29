@@ -1,0 +1,16 @@
+{
+  "name": "appnul-skills",
+  "version": "1.0.0",
+  "description": "Open-source cross-agent AI skills for clean UI, copy hygiene, and game craft (anti-neuroslop & friends)",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akronim-studio/appnul-skills.git"
+  },
+  "homepage": "https://appnul-skills.pages.dev",
+  "scripts": {
+    "check": "node scripts/check-skills.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
