@@ -10,7 +10,9 @@
   },
   "homepage": "https://appnul-skills.pages.dev",
   "scripts": {
+    "build": "node scripts/build.mjs",
     "check": "node scripts/check-skills.mjs",
+    "qa": "node scripts/qa-site.mjs",
     "test": "node --test tests/*.test.mjs"
   }
 }
